@@ -1,5 +1,23 @@
 {
   "commands": {
+    "Solar Pan/Tilt Cam 2K": [
+      {
+        "command": {
+          "command": "enableMotionDetection",
+          "parameter": "default",
+          "commandType": "command"
+        },
+        "description": "Set to enabled state"
+      },
+      {
+        "command": {
+          "command": "disableMotionDetection",
+          "parameter": "default",
+          "commandType": "command"
+        },
+        "description": "Set to disabled state"
+      }
+    ],
     "Video Doorbell": [
       {
         "command": {
@@ -194,6 +212,22 @@
           "commandType": "command"
         },
         "description": "set fan speed"
+      },
+      {
+        "command": {
+          "command": "setOscillation",
+          "parameter": "`on` or `off`",
+          "commandType": "command"
+        },
+        "description": "set horizontal oscillation"
+      },
+      {
+        "command": {
+          "command": "setVerticalOscillation",
+          "parameter": "`on` or `off`",
+          "commandType": "command"
+        },
+        "description": "set vertical oscillation"
       }
     ],
     "Battery Circulator Fan": [
@@ -244,6 +278,22 @@
           "commandType": "command"
         },
         "description": "Set fan close time"
+      },
+      {
+        "command": {
+          "command": "setOscillation",
+          "parameter": "`on` or `off`",
+          "commandType": "command"
+        },
+        "description": "Set horizontal oscillation. `on`: turn on. `off`: turn off"
+      },
+      {
+        "command": {
+          "command": "setVerticalOscillation",
+          "parameter": "`on` or `off`",
+          "commandType": "command"
+        },
+        "description": "Set vertical oscillation. `on`: turn on. `off`: turn off"
       }
     ],
     "Circulator Fan": [
@@ -294,6 +344,22 @@
           "commandType": "command"
         },
         "description": "Set fan close time"
+      },
+      {
+        "command": {
+          "command": "setOscillation",
+          "parameter": "`on` or `off`",
+          "commandType": "command"
+        },
+        "description": "Set horizontal oscillation. `on`: turn on. `off`: turn off"
+      },
+      {
+        "command": {
+          "command": "setVerticalOscillation",
+          "parameter": "`on` or `off`",
+          "commandType": "command"
+        },
+        "description": "Set vertical oscillation. `on`: turn on. `off`: turn off"
       }
     ],
     "Humidifier2": [
@@ -470,6 +536,22 @@
           "commandType": "command"
         },
         "description": "Set fan close time"
+      },
+      {
+        "command": {
+          "command": "setOscillation",
+          "parameter": "`on` or `off`",
+          "commandType": "command"
+        },
+        "description": "Set horizontal oscillation. `on`: turn on. `off`: turn off"
+      },
+      {
+        "command": {
+          "command": "setVerticalOscillation",
+          "parameter": "`on` or `off`",
+          "commandType": "command"
+        },
+        "description": "Set vertical oscillation. `on`: turn on. `off`: turn off"
       }
     ],
     "Blind Tilt": [
@@ -507,6 +589,40 @@
       }
     ],
     "Curtain 3": [
+      {
+        "command": {
+          "command": "setPosition",
+          "parameter": "index0,mode0,position0<br />e.g. `0,ff,80`",
+          "commandType": "command"
+        },
+        "description": "mode: 0 (Performance Mode), 1 (Silent Mode), ff (default mode) <br />position: 0~100 (0 means open, 100 means closed)"
+      },
+      {
+        "command": {
+          "command": "turnOff",
+          "parameter": "default",
+          "commandType": "command"
+        },
+        "description": "equivalent to set position to 100"
+      },
+      {
+        "command": {
+          "command": "turnOn",
+          "parameter": "default",
+          "commandType": "command"
+        },
+        "description": "equivalent to set position to 0"
+      },
+      {
+        "command": {
+          "command": "pause",
+          "parameter": "default",
+          "commandType": "command"
+        },
+        "description": "set to PAUSE state"
+      }
+    ],
+    "Curtain 4": [
       {
         "command": {
           "command": "setPosition",
@@ -850,6 +966,14 @@
           "commandType": "command"
         },
         "description": "set RGB color value"
+      },
+      {
+        "command": {
+          "command": "setLightEffect",
+          "parameter": "`{\"effectId\": effect_id_int}`<br>`effect_id_int`: Integer, required, `0–25`<br>`0`: Romance<br>`1`: Vitality<br>`2`: Heartthrob<br>`3`: Party<br>`4`: Dynamic<br>`5`: Mystery<br>`6`: Lightning<br>`7`: Rock<br>`8`: Starlight<br>`9`: Valentine's Day<br>`10`: Dream<br>`11`: Alarm<br>`12`: Fireworks<br>`13`: Waves<br>`14`: Christmas<br>`15`: Rainbow<br>`16`: Game<br>`17`: Halloween<br>`18`: Meditation<br>`19`: Starlit Sky<br>`20`: Sleep<br>`21`: Film<br>`22`: Sunrise<br>`23`: Sunset<br>`24`: New Year<br>`25`: Cherry Blossom",
+          "commandType": "command"
+        },
+        "description": "set a preset light effect. Example: `{\"effectId\": 1}` selects Vitality."
       }
     ],
     "RGBIC Neon Rope Light": [
@@ -892,6 +1016,14 @@
           "commandType": "command"
         },
         "description": "set RGB color value"
+      },
+      {
+        "command": {
+          "command": "setLightEffect",
+          "parameter": "`{\"effectId\": effect_id_int}`<br>`effect_id_int`: Integer, required, `0–25`<br>`0`: Romance<br>`1`: Vitality<br>`2`: Heartthrob<br>`3`: Party<br>`4`: Dynamic<br>`5`: Mystery<br>`6`: Lightning<br>`7`: Rock<br>`8`: Starlight<br>`9`: Valentine's Day<br>`10`: Dream<br>`11`: Alarm<br>`12`: Fireworks<br>`13`: Waves<br>`14`: Christmas<br>`15`: Rainbow<br>`16`: Game<br>`17`: Halloween<br>`18`: Meditation<br>`19`: Starlit Sky<br>`20`: Sleep<br>`21`: Film<br>`22`: Sunrise<br>`23`: Sunset<br>`24`: New Year<br>`25`: Cherry Blossom",
+          "commandType": "command"
+        },
+        "description": "set a preset light effect. Example: `{\"effectId\": 1}` selects Vitality."
       }
     ],
     "RGBIC Neon Wire Rope Light": [
@@ -934,6 +1066,14 @@
           "commandType": "command"
         },
         "description": "set RGB color value"
+      },
+      {
+        "command": {
+          "command": "setLightEffect",
+          "parameter": "`{\"effectId\": effect_id_int}`<br>`effect_id_int`: Integer, required, `0–25`<br>`0`: Romance<br>`1`: Vitality<br>`2`: Heartthrob<br>`3`: Party<br>`4`: Dynamic<br>`5`: Mystery<br>`6`: Lightning<br>`7`: Rock<br>`8`: Starlight<br>`9`: Valentine's Day<br>`10`: Dream<br>`11`: Alarm<br>`12`: Fireworks<br>`13`: Waves<br>`14`: Christmas<br>`15`: Rainbow<br>`16`: Game<br>`17`: Halloween<br>`18`: Meditation<br>`19`: Starlit Sky<br>`20`: Sleep<br>`21`: Film<br>`22`: Sunrise<br>`23`: Sunset<br>`24`: New Year<br>`25`: Cherry Blossom",
+          "commandType": "command"
+        },
+        "description": "set a preset light effect. Example: `{\"effectId\": 1}` selects Vitality."
       }
     ],
     "RGBICWW Ceiling Light": [
@@ -1024,6 +1164,14 @@
           "commandType": "command"
         },
         "description": "set color light RGB value"
+      },
+      {
+        "command": {
+          "command": "setLightEffect",
+          "parameter": "`{\"effectId\": effect_id_int}`<br>`effect_id_int`: Integer, required, `0–25`<br>`0`: Romance<br>`1`: Vitality<br>`2`: Heartthrob<br>`3`: Party<br>`4`: Dynamic<br>`5`: Mystery<br>`6`: Lightning<br>`7`: Rock<br>`8`: Starlight<br>`9`: Valentine's Day<br>`10`: Dream<br>`11`: Alarm<br>`12`: Fireworks<br>`13`: Waves<br>`14`: Christmas<br>`15`: Rainbow<br>`16`: Game<br>`17`: Halloween<br>`18`: Meditation<br>`19`: Starlit Sky<br>`20`: Sleep<br>`21`: Film<br>`22`: Sunrise<br>`23`: Sunset<br>`24`: New Year<br>`25`: Cherry Blossom",
+          "commandType": "command"
+        },
+        "description": "set a preset light effect for the color light. Example: `{\"effectId\": 1}` selects Vitality."
       }
     ],
     "RGBICWW Floor Lamp": [
@@ -1074,6 +1222,120 @@
           "commandType": "command"
         },
         "description": "set RGB color value"
+      },
+      {
+        "command": {
+          "command": "setLightEffect",
+          "parameter": "`{\"effectId\": effect_id_int}`<br>`effect_id_int`: Integer, required, `0–25`<br>`0`: Romance<br>`1`: Vitality<br>`2`: Heartthrob<br>`3`: Party<br>`4`: Dynamic<br>`5`: Mystery<br>`6`: Lightning<br>`7`: Rock<br>`8`: Starlight<br>`9`: Valentine's Day<br>`10`: Dream<br>`11`: Alarm<br>`12`: Fireworks<br>`13`: Waves<br>`14`: Christmas<br>`15`: Rainbow<br>`16`: Game<br>`17`: Halloween<br>`18`: Meditation<br>`19`: Starlit Sky<br>`20`: Sleep<br>`21`: Film<br>`22`: Sunrise<br>`23`: Sunset<br>`24`: New Year<br>`25`: Cherry Blossom",
+          "commandType": "command"
+        },
+        "description": "set a preset light effect. Example: `{\"effectId\": 1}` selects Vitality."
+      }
+    ],
+    "RGBICWW Light Bars": [
+      {
+        "command": {
+          "command": "turnOff",
+          "parameter": "default",
+          "commandType": "command"
+        },
+        "description": "set to OFF state"
+      },
+      {
+        "command": {
+          "command": "turnOn",
+          "parameter": "default",
+          "commandType": "command"
+        },
+        "description": "set to ON state"
+      },
+      {
+        "command": {
+          "command": "toggle",
+          "parameter": "default",
+          "commandType": "command"
+        },
+        "description": "toggle state"
+      },
+      {
+        "command": {
+          "command": "setBrightness",
+          "parameter": "`{0-100}`",
+          "commandType": "command"
+        },
+        "description": "set brightness"
+      },
+      {
+        "command": {
+          "command": "setColorTemperature",
+          "parameter": "`{2700-6500}`",
+          "commandType": "command"
+        },
+        "description": "set color temperature"
+      },
+      {
+        "command": {
+          "command": "setColor",
+          "parameter": "`\"{0-255}:{0-255}:{0-255}\"`",
+          "commandType": "command"
+        },
+        "description": "set RGB color value"
+      },
+      {
+        "command": {
+          "command": "setBrightnessAndTemperature",
+          "parameter": "`{\"brightness\": {1-100}, \"temperature\": {2700-6500}}`",
+          "commandType": "command"
+        },
+        "description": "set brightness and color temperature; the source example uses `brightness: 0`, which conflicts with the inline `1-100` range"
+      },
+      {
+        "command": {
+          "command": "setMusicColorMode",
+          "parameter": "`{\"colorList\": [\"{0-255}:{0-255}:{0-255}\"]}`",
+          "commandType": "command"
+        },
+        "description": "set music-mode colors"
+      },
+      {
+        "command": {
+          "command": "setMusicParamMode",
+          "parameter": "`{\"musicMode\": {0-5}, \"musicLevel\": {1-100}, \"sensitivity\": {1-100}, \"controllerMode\": 0, 1, or 2}`",
+          "commandType": "command"
+        },
+        "description": "set music-mode parameters"
+      },
+      {
+        "command": {
+          "command": "setEffectColorMode",
+          "parameter": "`{\"style\": Integer, \"colorList\": [\"{0-255}:{0-255}:{0-255}\"]}`",
+          "commandType": "command"
+        },
+        "description": "set effect colors; the `style` enumeration is referenced by the source but not present in the command table"
+      },
+      {
+        "command": {
+          "command": "setEffectSpeedMode",
+          "parameter": "`{\"speed\": {1-255}}`",
+          "commandType": "command"
+        },
+        "description": "set effect speed"
+      },
+      {
+        "command": {
+          "command": "setSegmentColorMode",
+          "parameter": "`{\"color\": \"{0-255}:{0-255}:{0-255}\", \"lightIndex\": {0-11}}`",
+          "commandType": "command"
+        },
+        "description": "set a Light Bars segment color"
+      },
+      {
+        "command": {
+          "command": "setLightEffect",
+          "parameter": "`{\"effectId\": Integer}`<br>`effectId`: required, `0–25`<br>`0`: Romance<br>`1`: Vitality<br>`2`: Heartthrob<br>`3`: Party<br>`4`: Dynamic<br>`5`: Mystery<br>`6`: Lightning<br>`7`: Rock<br>`8`: Starlight<br>`9`: Valentine's Day<br>`10`: Dream<br>`11`: Alarm<br>`12`: Fireworks<br>`13`: Waves<br>`14`: Christmas<br>`15`: Rainbow<br>`16`: Game<br>`17`: Halloween<br>`18`: Meditation<br>`19`: Starlit Sky<br>`20`: Sleep<br>`21`: Film<br>`22`: Sunrise<br>`23`: Sunset<br>`24`: New Year<br>`25`: Cherry Blossom",
+          "commandType": "command"
+        },
+        "description": "set a preset light effect"
       }
     ],
     "RGBICWW Strip Light": [
@@ -1124,6 +1386,14 @@
           "commandType": "command"
         },
         "description": "set RGB color value"
+      },
+      {
+        "command": {
+          "command": "setLightEffect",
+          "parameter": "`{\"effectId\": effect_id_int}`<br>`effect_id_int`: Integer, required, `0–25`<br>`0`: Romance<br>`1`: Vitality<br>`2`: Heartthrob<br>`3`: Party<br>`4`: Dynamic<br>`5`: Mystery<br>`6`: Lightning<br>`7`: Rock<br>`8`: Starlight<br>`9`: Valentine's Day<br>`10`: Dream<br>`11`: Alarm<br>`12`: Fireworks<br>`13`: Waves<br>`14`: Christmas<br>`15`: Rainbow<br>`16`: Game<br>`17`: Halloween<br>`18`: Meditation<br>`19`: Starlit Sky<br>`20`: Sleep<br>`21`: Film<br>`22`: Sunrise<br>`23`: Sunset<br>`24`: New Year<br>`25`: Cherry Blossom",
+          "commandType": "command"
+        },
+        "description": "set a preset light effect. Example: `{\"effectId\": 1}` selects Vitality."
       }
     ],
     "Strip Light 3": [
@@ -1376,6 +1646,32 @@
         "description": "disengage deadbolt or latch"
       }
     ],
+    "Lock Ultra Max": [
+      {
+        "command": {
+          "command": "lock",
+          "parameter": "default",
+          "commandType": "command"
+        },
+        "description": "rotate to locked position"
+      },
+      {
+        "command": {
+          "command": "unlock",
+          "parameter": "default",
+          "commandType": "command"
+        },
+        "description": "rotate to unlocked position"
+      },
+      {
+        "command": {
+          "command": "deadbolt",
+          "parameter": "default",
+          "commandType": "command"
+        },
+        "description": "disengage deadbolt or latch"
+      }
+    ],
     "Lock Ultra": [
       {
         "command": {
@@ -1496,6 +1792,40 @@
         "description": "disengage deadbolt or latch"
       }
     ],
+    "AI Art Frame 2": [
+      {
+        "command": {
+          "command": "next",
+          "parameter": "default",
+          "commandType": "command"
+        },
+        "description": "Switch to the next image"
+      },
+      {
+        "command": {
+          "command": "previous",
+          "parameter": "default",
+          "commandType": "command"
+        },
+        "description": "Switch to the previous image"
+      },
+      {
+        "command": {
+          "command": "deleteImage",
+          "parameter": "`random`, `newest` or `oldest`",
+          "commandType": "command"
+        },
+        "description": "Delete one image from the photo frame. **Deleted images cannot be recovered.**<br />`random`, delete a random image.<br />`newest`, delete the most recently added image.<br />`oldest`, delete the earliest added image.<br />The image currently displayed is never deleted. Images in the cloud that have not been downloaded to the frame are included. See the response below."
+      },
+      {
+        "command": {
+          "command": "uploadImage",
+          "parameter": "`{\"imageUrl\":\"https://...\"}` OR `{\"imageBase64\":\"data:image/jpeg;base64,...\"}`",
+          "commandType": "command"
+        },
+        "description": "Upload an image (choose one of imageUrl / imageBase64, do not pass both). `imageBase64` accepts a Base64 string with or without the `data:image/jpeg;base64,` prefix. Returns `statusCode` 402 when the image upload limit has been reached."
+      }
+    ],
     "AI Art Frame": [
       {
         "command": {
@@ -1512,6 +1842,14 @@
           "commandType": "command"
         },
         "description": "Switch to the previous image"
+      },
+      {
+        "command": {
+          "command": "deleteImage",
+          "parameter": "`random`, `newest` or `oldest`",
+          "commandType": "command"
+        },
+        "description": "Delete one image from the photo frame. **Deleted images cannot be recovered.**<br />`random`, delete a random image.<br />`newest`, delete the most recently added image.<br />`oldest`, delete the earliest added image.<br />The image currently displayed is never deleted. Images in the cloud that have not been downloaded to the frame are included. See the response below."
       },
       {
         "command": {
@@ -1642,7 +1980,59 @@
         "description": "set to OFF state"
       }
     ],
+    "Outdoor Plug (EU)": [
+      {
+        "command": {
+          "command": "turnOn",
+          "parameter": "default",
+          "commandType": "command"
+        },
+        "description": "set to ON state"
+      },
+      {
+        "command": {
+          "command": "turnOff",
+          "parameter": "default",
+          "commandType": "command"
+        },
+        "description": "set to OFF state"
+      },
+      {
+        "command": {
+          "command": "toggle",
+          "parameter": "default",
+          "commandType": "command"
+        },
+        "description": "toggle state"
+      }
+    ],
     "Plug Mini (EU)": [
+      {
+        "command": {
+          "command": "turnOn",
+          "parameter": "default",
+          "commandType": "command"
+        },
+        "description": "set to ON state"
+      },
+      {
+        "command": {
+          "command": "turnOff",
+          "parameter": "default",
+          "commandType": "command"
+        },
+        "description": "set to OFF state"
+      },
+      {
+        "command": {
+          "command": "toggle",
+          "parameter": "default",
+          "commandType": "command"
+        },
+        "description": "toggle state"
+      }
+    ],
+    "Plug Mini (IT)": [
       {
         "command": {
           "command": "turnOn",
@@ -1964,6 +2354,56 @@
         "description": "`fanLevel`, the vacuum level, `1-4`.<br />`waterLevel`, the mop moisture level, `1-2`.<br />`times`, the number of cycles, `1-2639999`, in theory."
       }
     ],
+    "S30": [
+      {
+        "command": {
+          "command": "startClean",
+          "parameter": "{\"action\": clean_mode_str, \"param\": {\"fanLevel\": fan_level_int, \"waterLevel\": water_level_int, \"times\": clean_cycle_int}}",
+          "commandType": "command"
+        },
+        "description": "start cleaning.<br />`action`, the cleaning mode, _sweep_ or _sweep_mop_.<br />`fanLevel`, the vacuum level, `1-4`.<br />`waterLevel`, the mop moisture level, `1-2`.<br />`times`, the number of cycles."
+      },
+      {
+        "command": {
+          "command": "pause",
+          "parameter": "default",
+          "commandType": "command"
+        },
+        "description": "pause."
+      },
+      {
+        "command": {
+          "command": "dock",
+          "parameter": "default",
+          "commandType": "command"
+        },
+        "description": "return to the base station and charge."
+      },
+      {
+        "command": {
+          "command": "setVolume",
+          "parameter": "`0-100`",
+          "commandType": "command"
+        },
+        "description": "set volume, `0-100`"
+      },
+      {
+        "command": {
+          "command": "selfClean",
+          "parameter": "`1`, `2`, `3` or `4`",
+          "commandType": "command"
+        },
+        "description": "must be a number.<br />mode `1`, wash the mop.<br />mode `2`, start drying.<br />mode `3`, stop drying.<br />mode `4`, empty the dustbin."
+      },
+      {
+        "command": {
+          "command": "changeParam",
+          "parameter": "{\"fanLevel\": fan_level_int, \"waterLevel\": water_level_int, \"times\": clean_cycle_int}",
+          "commandType": "command"
+        },
+        "description": "`fanLevel`, the vacuum level, `1-4`.<br />`waterLevel`, the mop moisture level, `1-2`.<br />`times`, the number of cycles."
+      }
+    ],
     "Robot Vacuum Cleaner K10+ Pro Combo": [
       {
         "command": {
@@ -2182,6 +2622,48 @@
           "commandType": "command"
         },
         "description": "set suction power level: 0 (Quiet), 1 (Standard), 2 (Strong), 3 (MAX)"
+      }
+    ],
+    "K11+ Pro": [
+      {
+        "command": {
+          "command": "startClean",
+          "parameter": "{\"action\": action_str, \"param\": {\"fanLevel\": fan_level_int, \"times\": clean_cycle_int}}",
+          "commandType": "command"
+        },
+        "description": "start cleaning. <br />`action_str`, the cleaning mode, _sweep_ or _mop_.<br />`fanLevel`, the vacuum level, `1-4`.<br />`times`, the number of cycles, `1-2639999`, in theory."
+      },
+      {
+        "command": {
+          "command": "pause",
+          "parameter": "default",
+          "commandType": "command"
+        },
+        "description": "pause."
+      },
+      {
+        "command": {
+          "command": "dock",
+          "parameter": "default",
+          "commandType": "command"
+        },
+        "description": "return to Auto-empty Station and charge."
+      },
+      {
+        "command": {
+          "command": "setVolume",
+          "parameter": "`0-100`",
+          "commandType": "command"
+        },
+        "description": "set volume, `0-100`"
+      },
+      {
+        "command": {
+          "command": "changeParam",
+          "parameter": "{\"fanLevel\": fan_level_int, \"waterLevel\": water_level_int, \"times\": clean_cycle_int}",
+          "commandType": "command"
+        },
+        "description": "change cleaning parameters, at least one parameter is required.<br />`fanLevel`, the vacuum level, `1-4`.<br />`waterLevel`, the mop moisture level, `1-2`.<br />`times`, the number of cycles, `1-2639999`, in theory."
       }
     ],
     "K11+": [
@@ -2830,6 +3312,9 @@
     ]
   },
   "device_type_aliases": {
+    "Outdoor PTC 3K": [
+      "Outdoor Pan/Tilt Cam 3K"
+    ],
     "Humidifier2": [
       "Evaporative Humidifier (Auto-refill)",
       "Evaporative Humidifier"
@@ -2839,6 +3324,9 @@
     ],
     "Curtain3": [
       "Curtain 3"
+    ],
+    "Curtain4": [
+      "Curtain 4"
     ],
     "Hub": [
       "Hub/Hub Plus/Hub Mini/Hub 2/Hub 3"
@@ -2861,11 +3349,17 @@
     "Smart Lock Pro": [
       "Lock Pro"
     ],
+    "Smart Lock Ultra Max": [
+      "Lock Ultra Max"
+    ],
     "Smart Lock Ultra": [
       "Lock Ultra"
     ],
     "Smart Lock": [
       "Lock"
+    ],
+    "remote with screen": [
+      "Universal Remote"
     ],
     "WeatherStation": [
       "Weather Station"
@@ -2875,6 +3369,9 @@
     ],
     "Robot Vacuum Cleaner S20": [
       "Floor Cleaning Robot S20"
+    ],
+    "Robot Vacuum Cleaner S30": [
+      "Floor Cleaning Robot S30"
     ],
     "Robot Vacuum Cleaner K10+ Pro Combo": [
       "K10+ Pro Combo"
@@ -2887,6 +3384,9 @@
     ],
     "K10+": [
       "Mini Robot Vacuum K10+"
+    ],
+    "Robot Vacuum Cleaner K11 Plus Pro": [
+      "Robot Vacuum K11+ Pro"
     ],
     "Robot Vacuum Cleaner K11+": [
       "Robot Vacuum K11+"
