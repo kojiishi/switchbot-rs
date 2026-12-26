@@ -7,6 +7,7 @@ use regex::Regex;
 /// # Examples
 /// ```
 /// # use switchbot_api::Markdown;
+/// assert_eq!(Markdown::new("a  \nb").to_string(), "a\nb");
 /// assert_eq!(Markdown::new("a<br>b").to_string(), "a\nb");
 /// ```
 #[derive(Clone, Debug, Default, serde::Deserialize)]
@@ -34,9 +35,10 @@ impl Markdown {
     }
 
     fn plain_text(&self) -> String {
-        const RE_BR_PAT: &str = r"(?i)<br\s*/?>";
-        static RE_BR: LazyLock<Regex> = LazyLock::new(|| Regex::new(RE_BR_PAT).unwrap());
-        RE_BR.replace_all(&self.markdown, "\n").into()
+        const RE_LINE_BREAK_PAT: &str = r"(?i)(?:<br\s*/?>| {2,}\r?\n)";
+        static RE_LINE_BREAK: LazyLock<Regex> =
+            LazyLock::new(|| Regex::new(RE_LINE_BREAK_PAT).unwrap());
+        RE_LINE_BREAK.replace_all(&self.markdown, "\n").into()
     }
 }
 
@@ -57,6 +59,11 @@ mod tests {
     #[test]
     fn plain_text() {
         assert_eq!(to_plain_text(""), "");
+
+        assert_eq!(to_plain_text("a  \nb"), "a\nb");
+        assert_eq!(to_plain_text("a   \nb"), "a\nb");
+        assert_eq!(to_plain_text("a  \r\nb"), "a\nb");
+        assert_eq!(to_plain_text("a  \nb  \nc"), "a\nb\nc");
 
         assert_eq!(to_plain_text("<br>"), "\n");
         assert_eq!(to_plain_text("<br/>"), "\n");
