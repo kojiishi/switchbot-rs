@@ -17,6 +17,14 @@ class Section(Enum):
     CONTROL_COMMANDS = auto()
 
 
+_RE_BR = re.compile(r"\s*<br\s*/?>\s*", re.IGNORECASE)
+
+
+def normalize_markdown(text: str) -> str:
+    """Convert HTML `<br>` tags to CommonMark hard line breaks (`  \\n`)."""
+    return _RE_BR.sub("  \n", text).strip()
+
+
 @dataclass
 class HelpData:
     commands: dict[str, list[dict[str, Any]]]
@@ -206,8 +214,8 @@ class ParsedMarkdown:
 
         command_type = columns[1].strip("`")
         command = columns[2]
-        parameter = columns[3]
-        description = columns[4]
+        parameter = normalize_markdown(columns[3])
+        description = normalize_markdown(columns[4])
         if not command:
             return
 

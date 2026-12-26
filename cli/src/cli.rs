@@ -5,8 +5,8 @@ use std::{
     iter::zip,
 };
 
-use itertools::Itertools;
-use switchbot_api::{Device, DeviceList, Help, SwitchBot};
+use itertools::{EitherOrBoth, Itertools};
+use switchbot_api::{CommandHelp, Device, DeviceList, Help, SwitchBot};
 
 use crate::{Args, CliCommand, CliCommandLine, MarkdownPrinter, UserInput};
 
@@ -225,18 +225,28 @@ impl Cli {
             )
         }
         let mut out = MarkdownPrinter::new();
-        writeln!(&mut out, "|---|---")?;
-        for help in command_helps {
-            writeln!(
-                &mut out,
-                "|{}|{}|",
-                help.command(),
-                help.description().markdown()
-            )?;
-        }
-        writeln!(&mut out, "|---|---")?;
+        Self::write_help_table(command_helps, &mut out)?;
         out.flush()?;
         println!("Please see {help_url} for more information");
+        Ok(())
+    }
+
+    fn write_help_table(command_helps: &[CommandHelp], mut out: impl Write) -> anyhow::Result<()> {
+        writeln!(out, "|---|---")?;
+        for help in command_helps {
+            let command = help.command().to_string();
+            let command_lines = command.split('\n').map(str::trim_end);
+            let description_lines = help.description().markdown().split('\n').map(str::trim_end);
+            for pair in command_lines.zip_longest(description_lines) {
+                let (cmd, desc) = match pair {
+                    EitherOrBoth::Both(c, d) => (c, d),
+                    EitherOrBoth::Left(c) => (c, ""),
+                    EitherOrBoth::Right(d) => ("", d),
+                };
+                writeln!(out, "|{cmd}|{desc}|")?;
+            }
+        }
+        writeln!(out, "|---|---")?;
         Ok(())
     }
 
@@ -490,5 +500,42 @@ mod tests {
         cli.args.aliases.insert("a".into(), "b".into());
         cli.execute("alias a").await.unwrap();
         assert_eq!(cli.args.aliases.len(), 0);
+    }
+
+    #[test]
+    fn write_help_table_multiline() {
+        let helps: Vec<CommandHelp> = serde_json::from_str(
+            r#"[
+                {
+                    "command": {
+                        "command": "turnOn",
+                        "parameter": "default",
+                        "commandType": "command"
+                    },
+                    "description": "Turn on"
+                },
+                {
+                    "command": {
+                        "command": "setPosition",
+                        "parameter": "a,b  \ne.g. `1,2`",
+                        "commandType": "command"
+                    },
+                    "description": "line 1  \nline 2  \nline 3"
+                }
+            ]"#,
+        )
+        .unwrap();
+        let mut buf = Vec::new();
+        Cli::write_help_table(&helps, &mut buf).unwrap();
+        let output = String::from_utf8(buf).unwrap();
+        assert_eq!(
+            output,
+            "|---|---\n\
+             |turnOn|Turn on|\n\
+             |setPosition:a,b|line 1|\n\
+             |e.g. `1,2`|line 2|\n\
+             ||line 3|\n\
+             |---|---\n"
+        );
     }
 }

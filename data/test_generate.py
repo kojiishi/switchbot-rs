@@ -2,7 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from generate import HelpData, ParsedMarkdown, Section
+from generate import HelpData, ParsedMarkdown, Section, normalize_markdown
 
 
 class TestGenerate(unittest.TestCase):
@@ -10,6 +10,20 @@ class TestGenerate(unittest.TestCase):
         self.assertEqual(Section.NONE.name, "NONE")
         self.assertEqual(Section.DEVICE_LIST_INFO.name, "DEVICE_LIST_INFO")
         self.assertEqual(Section.CONTROL_COMMANDS.name, "CONTROL_COMMANDS")
+
+    def test_normalize_markdown(self):
+        self.assertEqual(normalize_markdown("plain text"), "plain text")
+        self.assertEqual(normalize_markdown("a<br>b"), "a  \nb")
+        self.assertEqual(normalize_markdown("a<br/>b"), "a  \nb")
+        self.assertEqual(normalize_markdown("a<br />b"), "a  \nb")
+        self.assertEqual(normalize_markdown("a <BR /> b"), "a  \nb")
+        self.assertEqual(
+            normalize_markdown(
+                "mode `1`, wash.<br /> mode `2`, dry.<br />mode `3`, stop."
+            ),
+            "mode `1`, wash.  \nmode `2`, dry.  \nmode `3`, stop.",
+        )
+        self.assertEqual(normalize_markdown("<br />a<br />"), "a")
 
     def test_parse_markdown_file_physical(self):
         content = """# Test Device
@@ -27,7 +41,7 @@ Here is some text before the table that should not break parsing.
 | deviceType  | commandType | Command      | command parameter | Description |
 | ----------- | ----------- | ------------ | ----------------- | ----------- |
 | Test Device | command     | turnOn       | default           | Turn on |
-|             | command     | setMode      | 1                 | Set mode |
+|             | command     | setMode      | 1<br />e.g. `1`   | Set mode<br />mode `1`, auto |
 |             | custom      | specialCmd   | param1            | Special command |
 |             | command     |              |                   | Ignored |
 """
@@ -69,10 +83,10 @@ Here is some text before the table that should not break parsing.
                     {
                         "command": {
                             "command": "setMode",
-                            "parameter": "1",
+                            "parameter": "1  \ne.g. `1`",
                             "commandType": "command",
                         },
-                        "description": "Set mode",
+                        "description": "Set mode  \nmode `1`, auto",
                     },
                 ),
             )

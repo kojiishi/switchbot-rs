@@ -253,7 +253,7 @@
           "parameter": "`off`, `1`, or `2`",
           "commandType": "command"
         },
-        "description": "`off`, turn off nightlight,<br />`1`, bright <br />`2`, dim"
+        "description": "`off`, turn off nightlight,  \n`1`, bright  \n`2`, dim"
       },
       {
         "command": {
@@ -319,7 +319,7 @@
           "parameter": "`off`, `1`, or `2`",
           "commandType": "command"
         },
-        "description": "`off`, turn off nightlight,<br />`1`, bright <br />`2`, dim"
+        "description": "`off`, turn off nightlight,  \n`1`, bright  \n`2`, dim"
       },
       {
         "command": {
@@ -448,10 +448,10 @@
       {
         "command": {
           "command": "setMode",
-          "parameter": "`auto` or `101` or<br /> `102` or `103` or `{0~100}`",
+          "parameter": "`auto` or `101` or  \n`102` or `103` or `{0~100}`",
           "commandType": "command"
         },
-        "description": "auto, set to Auto Mode,<br />101, set atomization efficiency to 34%,<br />102, set atomization efficiency to 67%,<br />103, set atomization efficiency to 100%"
+        "description": "auto, set to Auto Mode,  \n101, set atomization efficiency to 34%,  \n102, set atomization efficiency to 67%,  \n103, set atomization efficiency to 100%"
       }
     ],
     "Smart Radiator Thermostat": [
@@ -511,7 +511,7 @@
           "parameter": "`off`, `1`, or `2`",
           "commandType": "command"
         },
-        "description": "`off`, turn off nightlight,<br />`1`, bright <br />`2`, dim"
+        "description": "`off`, turn off nightlight,  \n`1`, bright  \n`2`, dim"
       },
       {
         "command": {
@@ -558,10 +558,10 @@
       {
         "command": {
           "command": "setPosition",
-          "parameter": "direction;position<br />e.g. `up;60`",
+          "parameter": "direction;position  \ne.g. `up;60`",
           "commandType": "command"
         },
-        "description": "direction: up/down<br />position: 0~100 (0 means closed, 100 means open, it MUST be set to a multiple of 2. e.g. `up;48` or `up; 36`)"
+        "description": "direction: up/down  \nposition: 0~100 (0 means closed, 100 means open, it MUST be set to a multiple of 2. e.g. `up;48` or `up; 36`)"
       },
       {
         "command": {
@@ -592,10 +592,10 @@
       {
         "command": {
           "command": "setPosition",
-          "parameter": "index0,mode0,position0<br />e.g. `0,ff,80`",
+          "parameter": "index0,mode0,position0  \ne.g. `0,ff,80`",
           "commandType": "command"
         },
-        "description": "mode: 0 (Performance Mode), 1 (Silent Mode), ff (default mode) <br />position: 0~100 (0 means open, 100 means closed)"
+        "description": "mode: 0 (Performance Mode), 1 (Silent Mode), ff (default mode)  \nposition: 0~100 (0 means open, 100 means closed)"
       },
       {
         "command": {
@@ -626,10 +626,10 @@
       {
         "command": {
           "command": "setPosition",
-          "parameter": "index0,mode0,position0<br />e.g. `0,ff,80`",
+          "parameter": "index0,mode0,position0  \ne.g. `0,ff,80`",
           "commandType": "command"
         },
-        "description": "mode: 0 (Performance Mode), 1 (Silent Mode), ff (default mode) <br />position: 0~100 (0 means open, 100 means closed)"
+        "description": "mode: 0 (Performance Mode), 1 (Silent Mode), ff (default mode)  \nposition: 0~100 (0 means open, 100 means closed)"
       },
       {
         "command": {
@@ -660,10 +660,10 @@
       {
         "command": {
           "command": "setPosition",
-          "parameter": "index0,mode0,position0<br />e.g. `0,ff,80`",
+          "parameter": "index0,mode0,position0  \ne.g. `0,ff,80`",
           "commandType": "command"
         },
-        "description": "mode: 0 (Performance Mode), 1 (Silent Mode), ff (default mode) <br />position: 0~100 (0 means open, 100 means closed)"
+        "description": "mode: 0 (Performance Mode), 1 (Silent Mode), ff (default mode)  \nposition: 0~100 (0 means open, 100 means closed)"
       },
       {
         "command": {
@@ -970,7 +970,7 @@
       {
         "command": {
           "command": "setLightEffect",
-          "parameter": "`{\"effectId\": effect_id_int}`<br>`effect_id_int`: Integer, required, `0–25`<br>`0`: Romance<br>`1`: Vitality<br>`2`: Heartthrob<br>`3`: Party<br>`4`: Dynamic<br>`5`: Mystery<br>`6`: Lightning<br>`7`: Rock<br>`8`: Starlight<br>`9`: Valentine's Day<br>`10`: Dream<br>`11`: Alarm<br>`12`: Fireworks<br>`13`: Waves<br>`14`: Christmas<br>`15`: Rainbow<br>`16`: Game<br>`17`: Halloween<br>`18`: Meditation<br>`19`: Starlit Sky<br>`20`: Sleep<br>`21`: Film<br>`22`: Sunrise<br>`23`: Sunset<br>`24`: New Year<br>`25`: Cherry Blossom",
+          "parameter": "`{\"effectId\": effect_id_int}`  \n`effect_id_int`: Integer, required, `0–25`  \n`0`: Romance  \n`1`: Vitality  \n`2`: Heartthrob  \n`3`: Party  \n`4`: Dynamic  \n`5`: Mystery  \n`6`: Lightning  \n`7`: Rock  \n`8`: Starlight  \n`9`: Valentine's Day  \n`10`: Dream  \n`11`: Alarm  \n`12`: Fireworks  \n`13`: Waves  \n`14`: Christmas  \n`15`: Rainbow  \n`16`: Game  \n`17`: Halloween  \n`18`: Meditation  \n`19`: Starlit Sky  \n`20`: Sleep  \n`21`: Film  \n`22`: Sunrise  \n`23`: Sunset  \n`24`: New Year  \n`25`: Cherry Blossom",
           "commandType": "command"
         },
         "description": "set a preset light effect. Example: `{\"effectId\": 1}` selects Vitality."
@@ -1020,7 +1020,7 @@
       {
         "command": {
           "command": "setLightEffect",
-          "parameter": "`{\"effectId\": effect_id_int}`<br>`effect_id_int`: Integer, required, `0–25`<br>`0`: Romance<br>`1`: Vitality<br>`2`: Heartthrob<br>`3`: Party<br>`4`: Dynamic<br>`5`: Mystery<br>`6`: Lightning<br>`7`: Rock<br>`8`: Starlight<br>`9`: Valentine's Day<br>`10`: Dream<br>`11`: Alarm<br>`12`: Fireworks<br>`13`: Waves<br>`14`: Christmas<br>`15`: Rainbow<br>`16`: Game<br>`17`: Halloween<br>`18`: Meditation<br>`19`: Starlit Sky<br>`20`: Sleep<br>`21`: Film<br>`22`: Sunrise<br>`23`: Sunset<br>`24`: New Year<br>`25`: Cherry Blossom",
+          "parameter": "`{\"effectId\": effect_id_int}`  \n`effect_id_int`: Integer, required, `0–25`  \n`0`: Romance  \n`1`: Vitality  \n`2`: Heartthrob  \n`3`: Party  \n`4`: Dynamic  \n`5`: Mystery  \n`6`: Lightning  \n`7`: Rock  \n`8`: Starlight  \n`9`: Valentine's Day  \n`10`: Dream  \n`11`: Alarm  \n`12`: Fireworks  \n`13`: Waves  \n`14`: Christmas  \n`15`: Rainbow  \n`16`: Game  \n`17`: Halloween  \n`18`: Meditation  \n`19`: Starlit Sky  \n`20`: Sleep  \n`21`: Film  \n`22`: Sunrise  \n`23`: Sunset  \n`24`: New Year  \n`25`: Cherry Blossom",
           "commandType": "command"
         },
         "description": "set a preset light effect. Example: `{\"effectId\": 1}` selects Vitality."
@@ -1070,7 +1070,7 @@
       {
         "command": {
           "command": "setLightEffect",
-          "parameter": "`{\"effectId\": effect_id_int}`<br>`effect_id_int`: Integer, required, `0–25`<br>`0`: Romance<br>`1`: Vitality<br>`2`: Heartthrob<br>`3`: Party<br>`4`: Dynamic<br>`5`: Mystery<br>`6`: Lightning<br>`7`: Rock<br>`8`: Starlight<br>`9`: Valentine's Day<br>`10`: Dream<br>`11`: Alarm<br>`12`: Fireworks<br>`13`: Waves<br>`14`: Christmas<br>`15`: Rainbow<br>`16`: Game<br>`17`: Halloween<br>`18`: Meditation<br>`19`: Starlit Sky<br>`20`: Sleep<br>`21`: Film<br>`22`: Sunrise<br>`23`: Sunset<br>`24`: New Year<br>`25`: Cherry Blossom",
+          "parameter": "`{\"effectId\": effect_id_int}`  \n`effect_id_int`: Integer, required, `0–25`  \n`0`: Romance  \n`1`: Vitality  \n`2`: Heartthrob  \n`3`: Party  \n`4`: Dynamic  \n`5`: Mystery  \n`6`: Lightning  \n`7`: Rock  \n`8`: Starlight  \n`9`: Valentine's Day  \n`10`: Dream  \n`11`: Alarm  \n`12`: Fireworks  \n`13`: Waves  \n`14`: Christmas  \n`15`: Rainbow  \n`16`: Game  \n`17`: Halloween  \n`18`: Meditation  \n`19`: Starlit Sky  \n`20`: Sleep  \n`21`: Film  \n`22`: Sunrise  \n`23`: Sunset  \n`24`: New Year  \n`25`: Cherry Blossom",
           "commandType": "command"
         },
         "description": "set a preset light effect. Example: `{\"effectId\": 1}` selects Vitality."
@@ -1168,7 +1168,7 @@
       {
         "command": {
           "command": "setLightEffect",
-          "parameter": "`{\"effectId\": effect_id_int}`<br>`effect_id_int`: Integer, required, `0–25`<br>`0`: Romance<br>`1`: Vitality<br>`2`: Heartthrob<br>`3`: Party<br>`4`: Dynamic<br>`5`: Mystery<br>`6`: Lightning<br>`7`: Rock<br>`8`: Starlight<br>`9`: Valentine's Day<br>`10`: Dream<br>`11`: Alarm<br>`12`: Fireworks<br>`13`: Waves<br>`14`: Christmas<br>`15`: Rainbow<br>`16`: Game<br>`17`: Halloween<br>`18`: Meditation<br>`19`: Starlit Sky<br>`20`: Sleep<br>`21`: Film<br>`22`: Sunrise<br>`23`: Sunset<br>`24`: New Year<br>`25`: Cherry Blossom",
+          "parameter": "`{\"effectId\": effect_id_int}`  \n`effect_id_int`: Integer, required, `0–25`  \n`0`: Romance  \n`1`: Vitality  \n`2`: Heartthrob  \n`3`: Party  \n`4`: Dynamic  \n`5`: Mystery  \n`6`: Lightning  \n`7`: Rock  \n`8`: Starlight  \n`9`: Valentine's Day  \n`10`: Dream  \n`11`: Alarm  \n`12`: Fireworks  \n`13`: Waves  \n`14`: Christmas  \n`15`: Rainbow  \n`16`: Game  \n`17`: Halloween  \n`18`: Meditation  \n`19`: Starlit Sky  \n`20`: Sleep  \n`21`: Film  \n`22`: Sunrise  \n`23`: Sunset  \n`24`: New Year  \n`25`: Cherry Blossom",
           "commandType": "command"
         },
         "description": "set a preset light effect for the color light. Example: `{\"effectId\": 1}` selects Vitality."
@@ -1226,7 +1226,7 @@
       {
         "command": {
           "command": "setLightEffect",
-          "parameter": "`{\"effectId\": effect_id_int}`<br>`effect_id_int`: Integer, required, `0–25`<br>`0`: Romance<br>`1`: Vitality<br>`2`: Heartthrob<br>`3`: Party<br>`4`: Dynamic<br>`5`: Mystery<br>`6`: Lightning<br>`7`: Rock<br>`8`: Starlight<br>`9`: Valentine's Day<br>`10`: Dream<br>`11`: Alarm<br>`12`: Fireworks<br>`13`: Waves<br>`14`: Christmas<br>`15`: Rainbow<br>`16`: Game<br>`17`: Halloween<br>`18`: Meditation<br>`19`: Starlit Sky<br>`20`: Sleep<br>`21`: Film<br>`22`: Sunrise<br>`23`: Sunset<br>`24`: New Year<br>`25`: Cherry Blossom",
+          "parameter": "`{\"effectId\": effect_id_int}`  \n`effect_id_int`: Integer, required, `0–25`  \n`0`: Romance  \n`1`: Vitality  \n`2`: Heartthrob  \n`3`: Party  \n`4`: Dynamic  \n`5`: Mystery  \n`6`: Lightning  \n`7`: Rock  \n`8`: Starlight  \n`9`: Valentine's Day  \n`10`: Dream  \n`11`: Alarm  \n`12`: Fireworks  \n`13`: Waves  \n`14`: Christmas  \n`15`: Rainbow  \n`16`: Game  \n`17`: Halloween  \n`18`: Meditation  \n`19`: Starlit Sky  \n`20`: Sleep  \n`21`: Film  \n`22`: Sunrise  \n`23`: Sunset  \n`24`: New Year  \n`25`: Cherry Blossom",
           "commandType": "command"
         },
         "description": "set a preset light effect. Example: `{\"effectId\": 1}` selects Vitality."
@@ -1332,7 +1332,7 @@
       {
         "command": {
           "command": "setLightEffect",
-          "parameter": "`{\"effectId\": Integer}`<br>`effectId`: required, `0–25`<br>`0`: Romance<br>`1`: Vitality<br>`2`: Heartthrob<br>`3`: Party<br>`4`: Dynamic<br>`5`: Mystery<br>`6`: Lightning<br>`7`: Rock<br>`8`: Starlight<br>`9`: Valentine's Day<br>`10`: Dream<br>`11`: Alarm<br>`12`: Fireworks<br>`13`: Waves<br>`14`: Christmas<br>`15`: Rainbow<br>`16`: Game<br>`17`: Halloween<br>`18`: Meditation<br>`19`: Starlit Sky<br>`20`: Sleep<br>`21`: Film<br>`22`: Sunrise<br>`23`: Sunset<br>`24`: New Year<br>`25`: Cherry Blossom",
+          "parameter": "`{\"effectId\": Integer}`  \n`effectId`: required, `0–25`  \n`0`: Romance  \n`1`: Vitality  \n`2`: Heartthrob  \n`3`: Party  \n`4`: Dynamic  \n`5`: Mystery  \n`6`: Lightning  \n`7`: Rock  \n`8`: Starlight  \n`9`: Valentine's Day  \n`10`: Dream  \n`11`: Alarm  \n`12`: Fireworks  \n`13`: Waves  \n`14`: Christmas  \n`15`: Rainbow  \n`16`: Game  \n`17`: Halloween  \n`18`: Meditation  \n`19`: Starlit Sky  \n`20`: Sleep  \n`21`: Film  \n`22`: Sunrise  \n`23`: Sunset  \n`24`: New Year  \n`25`: Cherry Blossom",
           "commandType": "command"
         },
         "description": "set a preset light effect"
@@ -1390,7 +1390,7 @@
       {
         "command": {
           "command": "setLightEffect",
-          "parameter": "`{\"effectId\": effect_id_int}`<br>`effect_id_int`: Integer, required, `0–25`<br>`0`: Romance<br>`1`: Vitality<br>`2`: Heartthrob<br>`3`: Party<br>`4`: Dynamic<br>`5`: Mystery<br>`6`: Lightning<br>`7`: Rock<br>`8`: Starlight<br>`9`: Valentine's Day<br>`10`: Dream<br>`11`: Alarm<br>`12`: Fireworks<br>`13`: Waves<br>`14`: Christmas<br>`15`: Rainbow<br>`16`: Game<br>`17`: Halloween<br>`18`: Meditation<br>`19`: Starlit Sky<br>`20`: Sleep<br>`21`: Film<br>`22`: Sunrise<br>`23`: Sunset<br>`24`: New Year<br>`25`: Cherry Blossom",
+          "parameter": "`{\"effectId\": effect_id_int}`  \n`effect_id_int`: Integer, required, `0–25`  \n`0`: Romance  \n`1`: Vitality  \n`2`: Heartthrob  \n`3`: Party  \n`4`: Dynamic  \n`5`: Mystery  \n`6`: Lightning  \n`7`: Rock  \n`8`: Starlight  \n`9`: Valentine's Day  \n`10`: Dream  \n`11`: Alarm  \n`12`: Fireworks  \n`13`: Waves  \n`14`: Christmas  \n`15`: Rainbow  \n`16`: Game  \n`17`: Halloween  \n`18`: Meditation  \n`19`: Starlit Sky  \n`20`: Sleep  \n`21`: Film  \n`22`: Sunrise  \n`23`: Sunset  \n`24`: New Year  \n`25`: Cherry Blossom",
           "commandType": "command"
         },
         "description": "set a preset light effect. Example: `{\"effectId\": 1}` selects Vitality."
@@ -1815,7 +1815,7 @@
           "parameter": "`random`, `newest` or `oldest`",
           "commandType": "command"
         },
-        "description": "Delete one image from the photo frame. **Deleted images cannot be recovered.**<br />`random`, delete a random image.<br />`newest`, delete the most recently added image.<br />`oldest`, delete the earliest added image.<br />The image currently displayed is never deleted. Images in the cloud that have not been downloaded to the frame are included. See the response below."
+        "description": "Delete one image from the photo frame. **Deleted images cannot be recovered.**  \n`random`, delete a random image.  \n`newest`, delete the most recently added image.  \n`oldest`, delete the earliest added image.  \nThe image currently displayed is never deleted. Images in the cloud that have not been downloaded to the frame are included. See the response below."
       },
       {
         "command": {
@@ -1849,7 +1849,7 @@
           "parameter": "`random`, `newest` or `oldest`",
           "commandType": "command"
         },
-        "description": "Delete one image from the photo frame. **Deleted images cannot be recovered.**<br />`random`, delete a random image.<br />`newest`, delete the most recently added image.<br />`oldest`, delete the earliest added image.<br />The image currently displayed is never deleted. Images in the cloud that have not been downloaded to the frame are included. See the response below."
+        "description": "Delete one image from the photo frame. **Deleted images cannot be recovered.**  \n`random`, delete a random image.  \n`newest`, delete the most recently added image.  \n`oldest`, delete the earliest added image.  \nThe image currently displayed is never deleted. Images in the cloud that have not been downloaded to the frame are included. See the response below."
       },
       {
         "command": {
@@ -2224,7 +2224,7 @@
       {
         "command": {
           "command": "setMode",
-          "parameter": "channel;mode<br>e.g `1;0`",
+          "parameter": "channel;mode  \ne.g `1;0`",
           "commandType": "command"
         },
         "description": "The first item represents the switching of channel number, 1 represents channel number 1 and 2 represents channel number 2. The second item represents set the switch mode. `0`, toggle mode; `1`, edge switch mode; `2`, detached switch mode; `3`, momentary switch mode"
@@ -2245,7 +2245,7 @@
           "parameter": "{\"action\": clean_mode_str, \"param\": {\"fanLevel\": fan_level_int, \"waterLevel\": water_level_int, \"times\": clean_cycle_int}}",
           "commandType": "command"
         },
-        "description": "start cleaning.<br />`action`, the cleaning mode, _sweep_ or _sweep_mop_.<br />`fanLevel`, the vacuum level, `1-4`.<br />`waterLevel`, the mop moisture level, `1-2`.<br />`times`, the number of cycles, `1-2639999`, in theory."
+        "description": "start cleaning.  \n`action`, the cleaning mode, _sweep_ or _sweep_mop_.  \n`fanLevel`, the vacuum level, `1-4`.  \n`waterLevel`, the mop moisture level, `1-2`.  \n`times`, the number of cycles, `1-2639999`, in theory."
       },
       {
         "command": {
@@ -2285,7 +2285,7 @@
           "parameter": "`1` or `2` or `3`",
           "commandType": "command"
         },
-        "description": "mode `1`, wash the mop.<br />mode `2`, dry itself.<br /> mode `3`, terminate."
+        "description": "mode `1`, wash the mop.  \nmode `2`, dry itself.  \nmode `3`, terminate."
       },
       {
         "command": {
@@ -2293,7 +2293,7 @@
           "parameter": "{\"fanLevel\": fan_level_int, \"waterLevel\": water_level_int, \"times\": clean_cycle_int}",
           "commandType": "command"
         },
-        "description": "`fanLevel`, the vacuum level, `1-4`.<br />`waterLevel`, the mop moisture level, `1-2`.<br />`times`, the number of cycles, `1-2639999`, in theory."
+        "description": "`fanLevel`, the vacuum level, `1-4`.  \n`waterLevel`, the mop moisture level, `1-2`.  \n`times`, the number of cycles, `1-2639999`, in theory."
       }
     ],
     "S20": [
@@ -2303,7 +2303,7 @@
           "parameter": "{\"action\": clean_mode_str, \"param\": {\"fanLevel\": fan_level_int, \"waterLevel\": water_level_int, \"times\": clean_cycle_int}}",
           "commandType": "command"
         },
-        "description": "start cleaning.<br />`action`, the cleaning mode, _sweep_ or _sweep_mop_.<br />`fanLevel`, the vacuum level, `1-4`.<br />`waterLevel`, the mop moisture level, `1-2`.<br />`times`, the number of cycles, `1-2639999`, in theory."
+        "description": "start cleaning.  \n`action`, the cleaning mode, _sweep_ or _sweep_mop_.  \n`fanLevel`, the vacuum level, `1-4`.  \n`waterLevel`, the mop moisture level, `1-2`.  \n`times`, the number of cycles, `1-2639999`, in theory."
       },
       {
         "command": {
@@ -2343,7 +2343,7 @@
           "parameter": "`1` or `2` or `3`",
           "commandType": "command"
         },
-        "description": "mode `1`, wash the mop.<br />mode `2`, dry itself.<br /> mode `3`, terminate."
+        "description": "mode `1`, wash the mop.  \nmode `2`, dry itself.  \nmode `3`, terminate."
       },
       {
         "command": {
@@ -2351,7 +2351,7 @@
           "parameter": "{\"fanLevel\": fan_level_int, \"waterLevel\": water_level_int, \"times\": clean_cycle_int}",
           "commandType": "command"
         },
-        "description": "`fanLevel`, the vacuum level, `1-4`.<br />`waterLevel`, the mop moisture level, `1-2`.<br />`times`, the number of cycles, `1-2639999`, in theory."
+        "description": "`fanLevel`, the vacuum level, `1-4`.  \n`waterLevel`, the mop moisture level, `1-2`.  \n`times`, the number of cycles, `1-2639999`, in theory."
       }
     ],
     "S30": [
@@ -2361,7 +2361,7 @@
           "parameter": "{\"action\": clean_mode_str, \"param\": {\"fanLevel\": fan_level_int, \"waterLevel\": water_level_int, \"times\": clean_cycle_int}}",
           "commandType": "command"
         },
-        "description": "start cleaning.<br />`action`, the cleaning mode, _sweep_ or _sweep_mop_.<br />`fanLevel`, the vacuum level, `1-4`.<br />`waterLevel`, the mop moisture level, `1-2`.<br />`times`, the number of cycles."
+        "description": "start cleaning.  \n`action`, the cleaning mode, _sweep_ or _sweep_mop_.  \n`fanLevel`, the vacuum level, `1-4`.  \n`waterLevel`, the mop moisture level, `1-2`.  \n`times`, the number of cycles."
       },
       {
         "command": {
@@ -2393,7 +2393,7 @@
           "parameter": "`1`, `2`, `3` or `4`",
           "commandType": "command"
         },
-        "description": "must be a number.<br />mode `1`, wash the mop.<br />mode `2`, start drying.<br />mode `3`, stop drying.<br />mode `4`, empty the dustbin."
+        "description": "must be a number.  \nmode `1`, wash the mop.  \nmode `2`, start drying.  \nmode `3`, stop drying.  \nmode `4`, empty the dustbin."
       },
       {
         "command": {
@@ -2401,7 +2401,7 @@
           "parameter": "{\"fanLevel\": fan_level_int, \"waterLevel\": water_level_int, \"times\": clean_cycle_int}",
           "commandType": "command"
         },
-        "description": "`fanLevel`, the vacuum level, `1-4`.<br />`waterLevel`, the mop moisture level, `1-2`.<br />`times`, the number of cycles."
+        "description": "`fanLevel`, the vacuum level, `1-4`.  \n`waterLevel`, the mop moisture level, `1-2`.  \n`times`, the number of cycles."
       }
     ],
     "Robot Vacuum Cleaner K10+ Pro Combo": [
@@ -2411,7 +2411,7 @@
           "parameter": "{\"action\": action_str, \"param\": {\"fanLevel\": fan_level_int, \"times\": clean_cycle_int}}",
           "commandType": "command"
         },
-        "description": "start cleaning. <br />`action_str`, the cleaning mode, _sweep_ or _mop_.<br />`fanLevel`, the vacuum level, `1-4`.<br />`times`, the number of cycles, `1-2639999`, in theory."
+        "description": "start cleaning.  \n`action_str`, the cleaning mode, _sweep_ or _mop_.  \n`fanLevel`, the vacuum level, `1-4`.  \n`times`, the number of cycles, `1-2639999`, in theory."
       },
       {
         "command": {
@@ -2453,7 +2453,7 @@
           "parameter": "{\"action\": action_str, \"param\": {\"fanLevel\": fan_level_int, \"times\": clean_cycle_int}}",
           "commandType": "command"
         },
-        "description": "start cleaning. <br />`action_str`, the cleaning mode, _sweep_ or _mop_.<br />`fanLevel`, the vacuum level, `1-4`.<br />`times`, the number of cycles, `1-2639999`, in theory."
+        "description": "start cleaning.  \n`action_str`, the cleaning mode, _sweep_ or _mop_.  \n`fanLevel`, the vacuum level, `1-4`.  \n`times`, the number of cycles, `1-2639999`, in theory."
       },
       {
         "command": {
@@ -2631,7 +2631,7 @@
           "parameter": "{\"action\": action_str, \"param\": {\"fanLevel\": fan_level_int, \"times\": clean_cycle_int}}",
           "commandType": "command"
         },
-        "description": "start cleaning. <br />`action_str`, the cleaning mode, _sweep_ or _mop_.<br />`fanLevel`, the vacuum level, `1-4`.<br />`times`, the number of cycles, `1-2639999`, in theory."
+        "description": "start cleaning.  \n`action_str`, the cleaning mode, _sweep_ or _mop_.  \n`fanLevel`, the vacuum level, `1-4`.  \n`times`, the number of cycles, `1-2639999`, in theory."
       },
       {
         "command": {
@@ -2663,7 +2663,7 @@
           "parameter": "{\"fanLevel\": fan_level_int, \"waterLevel\": water_level_int, \"times\": clean_cycle_int}",
           "commandType": "command"
         },
-        "description": "change cleaning parameters, at least one parameter is required.<br />`fanLevel`, the vacuum level, `1-4`.<br />`waterLevel`, the mop moisture level, `1-2`.<br />`times`, the number of cycles, `1-2639999`, in theory."
+        "description": "change cleaning parameters, at least one parameter is required.  \n`fanLevel`, the vacuum level, `1-4`.  \n`waterLevel`, the mop moisture level, `1-2`.  \n`times`, the number of cycles, `1-2639999`, in theory."
       }
     ],
     "K11+": [
@@ -2673,7 +2673,7 @@
           "parameter": "{\"action\": action_str, \"param\": {\"fanLevel\": fan_level_int, \"times\": clean_cycle_int}}",
           "commandType": "command"
         },
-        "description": "start cleaning. <br />`action_str`, the cleaning mode, _sweep_ or _mop_.<br />`fanLevel`, the vacuum level, `1-4`.<br />`times`, the number of cycles, `1-2639999`, in theory."
+        "description": "start cleaning.  \n`action_str`, the cleaning mode, _sweep_ or _mop_.  \n`fanLevel`, the vacuum level, `1-4`.  \n`times`, the number of cycles, `1-2639999`, in theory."
       },
       {
         "command": {
@@ -2705,7 +2705,7 @@
           "parameter": "{\"fanLevel\": fan_level_int, \"waterLevel\": water_level_int, \"times\": clean_cycle_int}",
           "commandType": "command"
         },
-        "description": "`fanLevel`, the vacuum level, `1-4`.<br />`waterLevel`, the mop moisture level, `1-2`.<br />`times`, the number of cycles, `1-2639999`, in theory."
+        "description": "`fanLevel`, the vacuum level, `1-4`.  \n`waterLevel`, the mop moisture level, `1-2`.  \n`times`, the number of cycles, `1-2639999`, in theory."
       }
     ]
   },
@@ -2738,10 +2738,10 @@
       {
         "command": {
           "command": "setAll",
-          "parameter": "{temperature},{mode},{fan speed},{power state}<br />e.g. `26,1,3,on`",
+          "parameter": "{temperature},{mode},{fan speed},{power state}  \ne.g. `26,1,3,on`",
           "commandType": "command"
         },
-        "description": "the unit of temperature is in celsius; <br />modes include 0/1 (auto), 2 (cool), 3 (dry), 4 (fan), 5 (heat); <br />fan speed includes 1 (auto), 2 (low), 3 (medium), 4 (high); <br />power state includes on and off"
+        "description": "the unit of temperature is in celsius;  \nmodes include 0/1 (auto), 2 (cool), 3 (dry), 4 (fan), 5 (heat);  \nfan speed includes 1 (auto), 2 (low), 3 (medium), 4 (high);  \npower state includes on and off"
       },
       {
         "command": {
